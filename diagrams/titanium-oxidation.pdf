@@ -1,0 +1,197 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources 4 0 R /MediaBox [0 0 600 400] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >>
+endobj
+5 0 obj
+<< /Length 2000 >>
+stream
+BT
+/F1 12 Tf
+50 350 Td
+(Titanium Oxidation States and Reduction Potentials) Tj
+ET
+
+BT
+/F1 10 Tf
+50 320 Td
+(Oxidation State Diagram) Tj
+ET
+
+q
+1 0 0 1 0 0 cm
+0.8 0.8 0.8 rg
+50 150 100 60 re
+f
+0 0 0 RG
+0 0 0 rg
+1 w
+50 150 100 60 re
+S
+BT
+/F1 9 Tf
+65 195 Td
+(Ti) Tj
+ET
+BT
+/F1 8 Tf
+68 185 Td
+(N.O. 0) Tj
+ET
+BT
+/F1 8 Tf
+62 177 Td
+(E°: 0 V) Tj
+ET
+
+0.9 0.9 1 rg
+160 150 100 60 re
+f
+0 0 0 RG
+0 0 0 rg
+1 w
+160 150 100 60 re
+S
+BT
+/F1 9 Tf
+175 195 Td
+(Ti²⁺) Tj
+ET
+BT
+/F1 8 Tf
+168 185 Td
+(N.O. +2) Tj
+ET
+BT
+/F1 8 Tf
+160 177 Td
+(E°: -3.26 V) Tj
+ET
+
+1 0.6 1 rg
+270 150 100 60 re
+f
+0 0 0 RG
+0 0 0 rg
+2 w
+270 150 100 60 re
+S
+BT
+/F1 9 Tf
+285 195 Td
+(Ti³⁺) Tj
+ET
+BT
+/F1 8 Tf
+278 185 Td
+(N.O. +3) Tj
+ET
+BT
+/F1 8 Tf
+270 177 Td
+(E°: -3.63 V) Tj
+ET
+
+0.9 0.9 1 rg
+380 150 100 60 re
+f
+0 0 0 RG
+0 0 0 rg
+1 w
+380 150 100 60 re
+S
+BT
+/F1 9 Tf
+395 195 Td
+(TiO²⁺) Tj
+ET
+BT
+/F1 8 Tf
+388 185 Td
+(N.O. +4) Tj
+ET
+BT
+/F1 8 Tf
+380 177 Td
+(E°: -3.53 V) Tj
+ET
+
+0 0 0 RG
+2 w
+150 180 m
+160 180 l
+S
+
+260 180 m
+270 180 l
+S
+
+370 180 m
+380 180 l
+S
+
+BT
+/F1 8 Tf
+153 188 Td
+(-1e⁻) Tj
+ET
+
+BT
+/F1 8 Tf
+263 188 Td
+(-1e⁻) Tj
+ET
+
+BT
+/F1 8 Tf
+373 188 Td
+(-1e⁻) Tj
+ET
+
+q
+BT
+/F1 9 Tf
+50 100 Td
+(Legend:) Tj
+ET
+
+/F1 8 Tf
+50 85 Td
+(N.O. = Oxidation Number) Tj
+ET
+
+/F1 8 Tf
+50 75 Td
+(E° = Standard Reduction Potential) Tj
+ET
+
+/F1 8 Tf
+50 65 Td
+(Highlighted: Ti³⁺ is the most reduced/unstable state) Tj
+ET
+Q
+
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000214 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2359
+%%EOF
